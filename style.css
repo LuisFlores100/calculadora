@@ -1,0 +1,88 @@
+/* Fondo general */
+body {
+  background-color: #0a0a0a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Orbitron", sans-serif;
+  color: #00fff7;
+}
+
+/* Calculadora */
+.calculadora {
+  background-color: #111;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px #00fff7, inset 0 0 15px #00fff7;
+  width: 320px;
+}
+
+/* Pantalla */
+#pantalla {
+  width: 100%;
+  height: 60px;
+  background-color: #000;
+  color: #00fff7;
+  font-size: 28px;
+  text-align: right;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: inset 0 0 10px #00fff7;
+  margin-bottom: 15px;
+}
+
+/* Botones */
+.botones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  height: 60px;
+  font-size: 22px;
+  border: none;
+  border-radius: 10px;
+  background-color: #1a1a1a;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 0 8px #00fff7;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #00fff7;
+  color: #000;
+  box-shadow: 0 0 20px #00fff7, 0 0 30px #00fff7;
+}
+
+/* Botón de igual */
+.btn-igual {
+  background-color: #ff00c8;
+  box-shadow: 0 0 10px #ff00c8;
+}
+
+.btn-igual:hover {
+  background-color: #fff;
+  color: #ff00c8;
+  box-shadow: 0 0 25px #ff00c8, 0 0 35px #ff00c8;
+}
+
+/* Botón de limpiar */
+.btn-funcion {
+  background-color: #ff0044;
+  box-shadow: 0 0 10px #ff0044;
+}
+
+.btn-funcion:hover {
+  background-color: #fff;
+  color: #ff0044;
+  box-shadow: 0 0 25px #ff0044, 0 0 35px #ff0044;
+}
+
+/* Botones de operaciones */
+.btn-operador {
+  color: #00fff7;
+}
